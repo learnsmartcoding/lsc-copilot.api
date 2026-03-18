@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LSC.Copilot.Api\LSC.Copilot.Api.csproj" />
+  <Project Path="LSC.Copilot.Application/LSC.Copilot.Application.csproj" Id="52652766-c939-4ac7-8bbe-b42ff98a4e8c" />
+  <Project Path="LSC.Copilot.Domain/LSC.Copilot.Domain.csproj" Id="648400d5-6d22-4cae-8a04-02b877bc752e" />
+  <Project Path="LSC.Copilot.Infrastructure/LSC.Copilot.Infrastructure.csproj" Id="d30f282c-aa99-4a80-92e7-e2ecb65ca8f8" />
+</Solution>

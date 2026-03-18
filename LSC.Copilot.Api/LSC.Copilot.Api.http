@@ -1,0 +1,6 @@
+@LSC.Copilot.Api_HostAddress = http://localhost:5226
+
+GET {{LSC.Copilot.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
